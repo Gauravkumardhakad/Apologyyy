@@ -1,0 +1,449 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Riya ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: #fff5f5;
+    color: #704653;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+h1, h2 {
+    font-family: 'Dancing Script', cursive;
+}
+
+h1 { font-size: clamp(48px, 9vw, 85px); }
+h2 { font-size: clamp(38px, 7vw, 60px); }
+
+p {
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+button {
+    border: none;
+    background: #d77c96;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 40px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: #bd607c;
+}
+
+.small {
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+/* Welcome */
+
+#home {
+    background: linear-gradient(135deg, #ffe4e9, #fff7f2);
+    flex-direction: column;
+}
+
+#home h1 { color: #bb607e; }
+
+#home p {
+    max-width: 480px;
+    margin: 20px auto 30px;
+}
+
+.floating-heart {
+    position: absolute;
+    color: #e6a1b4;
+    animation: float 6s infinite ease-in-out;
+    pointer-events: none;
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0) rotate(0); }
+    50% { transform: translateY(-30px) rotate(15deg); }
+}
+
+/* Envelope */
+
+#letter {
+    background: #fff9f5;
+    flex-direction: column;
+}
+
+.envelope {
+    width: 230px;
+    height: 155px;
+    background: #e7a4b5;
+    position: relative;
+    margin: 50px auto 35px;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: 0 15px 35px #c9869630;
+}
+
+.envelope:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-left: 115px solid transparent;
+    border-right: 115px solid transparent;
+    border-top: 90px solid #ce8097;
+    transform-origin: top;
+    transition: .8s;
+    z-index: 2;
+}
+
+.envelope.open:before {
+    transform: rotateX(180deg);
+}
+
+.envelope:after {
+    content: "❤️";
+    position: absolute;
+    top: 55px;
+    left: 95px;
+    font-size: 35px;
+    z-index: 3;
+}
+
+.letter-content {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px #b96e8020;
+    line-height: 2;
+    display: none;
+}
+
+.letter-content.show {
+    display: block;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Garden */
+
+#garden {
+    background: linear-gradient(#fff0f2, #fce4e9);
+    flex-direction: column;
+}
+
+.flowers {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 55px 0;
+}
+
+.flower {
+    font-size: 55px;
+    opacity: 0;
+    transform: translateY(40px) scale(.5);
+    transition: 1s;
+}
+
+.flower.bloom {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Memories */
+
+#memories {
+    background: #fffaf5;
+    flex-direction: column;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 650px;
+    width: 100%;
+    margin: 40px auto;
+}
+
+.memory {
+    background: white;
+    padding: 12px;
+    box-shadow: 0 8px 25px #ac788020;
+    transform: rotate(-2deg);
+}
+
+.memory:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.memory img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background: #f9e3e8;
+}
+
+.memory p {
+    padding: 12px 4px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 22px;
+}
+
+/* Final */
+
+#final {
+    background: linear-gradient(135deg, #f9dce4, #fff1ed);
+    flex-direction: column;
+}
+
+#final p {
+    max-width: 480px;
+    margin: 20px auto;
+}
+
+.signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    margin-top: 30px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #f9e4e8;
+    font-size: 12px;
+}
+
+/* Navigation */
+
+nav {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+}
+
+nav a {
+    color: #a65773;
+    text-decoration: none;
+    background: #ffffffdd;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-size: 12px;
+}
+
+@media(max-width: 550px) {
+    .memory-grid { gap: 12px; }
+    .memory img { height: 130px; }
+    .letter-content { padding: 22px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav><a href="#home">♡ For Riya</a></nav>
+
+<!-- HOME -->
+<section id="home">
+
+    <span class="floating-heart" style="top:15%;left:15%;font-size:30px">♡</span>
+    <span class="floating-heart" style="top:30%;right:12%;font-size:25px">♥</span>
+    <span class="floating-heart" style="bottom:15%;left:20%;font-size:35px">♡</span>
+
+    <div class="small">A little something for you</div>
+
+    <h1>Hey Riya... 🌷</h1>
+
+    <p>
+        I don't really know where to begin,
+        so I thought I'd create a little world
+        where I could say what I couldn't express properly.
+    </p>
+
+    <button onclick="goTo('letter')">
+        There's something for you 💌
+    </button>
+
+</section>
+
+<!-- LETTER -->
+<section id="letter">
+
+    <div class="small">A letter from my heart</div>
+
+    <h2>Something I wanted to say...</h2>
+
+    <div class="envelope" id="envelope"
+         onclick="openLetter()"></div>
+
+    <p id="hint">Tap the envelope to open it ❤️</p>
+
+    <div class="letter-content" id="letterContent">
+
+        <h2>I'm Sorry, Riya.</h2>
+
+        <p>
+            I know that a simple sorry cannot undo everything,
+            but I genuinely want you to know that I regret
+            hurting you.
+        </p>
+
+        <p>
+            Maybe I didn't understand things the way I should have.
+            Maybe my words or actions made you feel differently
+            than I ever intended.
+        </p>
+
+        <p>
+            I'm not writing this to justify myself.
+            I just want to acknowledge that I could have done better.
+        </p>
+
+        <p>
+            You deserve honesty, kindness and respect.
+            And I'm truly sorry for the moments when I fell short.
+        </p>
+
+        <p>
+            I don't expect you to forget anything or respond
+            in a particular way. I just wanted to say this
+            sincerely.
+        </p>
+
+        <h2>I'm genuinely sorry. ❤️</h2>
+
+    </div>
+
+</section>
+
+<!-- GARDEN -->
+<section id="garden">
+
+    <div class="small">A little garden for you</div>
+
+    <h2>Some things deserve to bloom 🌸</h2>
+
+    <p>
+        Just like flowers, good things need patience,
+        care and understanding.
+    </p>
+
+    <div class="flowers">
+        <span class="flower">🌷</span>
+        <span class="flower">🌸</span>
+        <span class="flower">🌻</span>
+        <span class="flower">🌹</span>
+        <span class="flower">🌼</span>
+    </div>
+
+    <button onclick="bloomFlowers()">
+        Make the flowers bloom 🌱
+    </button>
+
+</section>
+
+<!-- FINAL -->
+<section id="final">
+
+    <div class="small">Before you go...</div>
+
+    <h2>One last thing, Riya ❤️</h2>
+
+    <p>
+        I can't change what has happened,
+        but I can acknowledge it and try to be better.
+    </p>
+
+    <p>
+        I hope this little corner of the internet
+        brought even the smallest smile to your face.
+    </p>
+
+    <h2>I'm Sorry. 🌷</h2>
+
+    <div class="signature">
+        With sincerity ❤️
+    </div>
+
+    <p style="font-size:12px;margin-top:35px">
+        Take your time. No pressure, ever.
+    </p>
+
+</section>
+
+<footer>
+    Made with care, just for Riya ♡
+</footer>
+
+<script>
+
+function goTo(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function openLetter() {
+    document.getElementById("envelope")
+        .classList.add("open");
+
+    document.getElementById("letterContent")
+        .classList.add("show");
+
+    document.getElementById("hint").style.display = "none";
+}
+
+function bloomFlowers() {
+    const flowers = document.querySelectorAll(".flower");
+
+    flowers.forEach((flower, index) => {
+        setTimeout(() => {
+            flower.classList.add("bloom");
+        }, index * 400);
+    });
+}
+
+</script>
+
+</body>
+</html>
